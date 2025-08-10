@@ -1,3 +1,5 @@
-asf asf af 
-<a>
-    çföamföçma </a>
+<?php
+     function denem(){
+
+    }
+   ?>
